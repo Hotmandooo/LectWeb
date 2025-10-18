@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="EUC-KR">
+    <title>주간 식단표</title>
+    <style>
+        body {
+            background-color: #f4f7f6;
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .menu-table {
+            width: 100%;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+
+        .menu-table th,
+        .menu-table td {
+            border: 1px solid #e0e0e0;
+            padding: 12px;
+            text-align: left;
+            line-height: 1.6;
+        }
+
+        .menu-table thead th {
+            text-align: center;
+            font-size: 16px;
+            color: #fff;
+            padding: 15px 10px;
+        }
+
+        .menu-table tbody td {
+            background-color: #ffffff;
+        }
+
+        .menu-table tbody td:hover {
+            background-color: #fffde7;
+        }
+
+        .category {
+            background-color: #f5f5f5;
+            text-align: center;
+            font-size: 16px;
+            width: 100px;
+        }
+
+        .mon { background-color: #4a90e2; }
+        .tue { background-color: #50e3c2; }
+        .wed { background-color: #f5a623; }
+        .thu { background-color: #bd10e0; }
+        .fri { background-color: #d0021b; }
+
+        .corner {
+            color: #d9534f;
+            font-size: 14px;
+        }
+
+        .favorite-menu {
+            background-color: #fff3cd;
+        }
+
+        .menu-table tfoot td {
+            background-color: #e9ecef;
+            text-align: center;
+            font-size: 13px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>2025년 10월 셋째 주 식단표</h2>
+
+    <table class="menu-table">
+        <thead>
+            <tr>
+                <th><strong>구분</strong></th>
+                <th class="mon"><strong>10/13 (월)</strong></th>
+                <th class="tue"><strong>10/14 (화)</strong></th>
+                <th class="wed"><strong>10/15 (수)</strong></th>
+                <th class="thu"><strong>10/16 (목)</strong></th>
+                <th class="fri"><strong>10/17 (금)</strong></th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td class="category" rowspan="2">
+                    <strong>조식</strong><br><br>
+                    <span class="corner">(A코너)</span><br>
+                    &<br>
+                    라면타임<br><br>
+                    <span class="corner">B코너</span>
+                </td>
+                <td><span class="corner"><strong>[A코너]</strong></span><br>백미밥&김치콩나물국<br>고추장돈불고기</td>
+                <td><span class="corner"><strong>[A코너]</strong></span><br>장터국밥/야채샐러드<br>두부구이&양념장</td>
+                <td><span class="corner"><strong>[A코너]</strong></span><br>치킨카레덮밥<br>근대된장국</td>
+                <td><span class="corner"><strong>[A코너]</strong></span><br>모닝빵샌드위치/야채죽<br>만두강정</td>
+                <td><span class="corner"><strong>[A코너]</strong></span><br>야채볶음밥&계란후라이<br>짜장소스/장국</td>
+            </tr>
+            <tr>
+                <td><span class="corner"><strong>[B코너]</strong></span><br>등심돈까스<br>제육덮밥</td>
+                <td><span class="corner"><strong>[B코너]</strong></span><br>생선까스<br>치킨마요덮밥</td>
+                <td><span class="corner"><strong>[B코너]</strong></span><br>고구마돈까스<br>제육덮밥</td>
+                <td><span class="corner"><strong>[B코너]</strong></span><br>치즈돈까스<br>생선까스</td>
+                <td><span class="corner"><strong>[B코너]</strong></span><br>치킨까스<br>제육덮밥</td>
+            </tr>
+            <tr>
+                <td class="category">
+                    <strong>중식</strong><br><br>
+                    <span class="corner">C코너</span>
+                </td>
+                <td>꼬지어묵우동<br>새우튀김<br>단무지</td>
+                <td>돌솥알밥<br>유부미소국<br>제육볶음<br>깍두기</td>
+                <td>맑은순대국<br>찰순대<br>부추무침<br>깍두기</td>
+                <td>돈육김치찌개<br>계란말이<br>콩나물무침<br>배추김치</td>
+                <td class="favorite-menu">
+                    <strong>* 짜장면</strong><br>짬뽕국물<br>탕수육<br>단무지<br>양파춘장
+                </td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3"><strong>조식(천원의 아침밥&라면)</strong></td>
+                <td colspan="3"><strong>단품코너(A,B,C코너) 및 카페</strong></td>
+            </tr>
+            <tr>
+                <td><strong>OPEN</strong></td>
+                <td colspan="2"><strong>CLOSE</strong></td>
+                <td><strong>OPEN</strong></td>
+                <td colspan="2"><strong>CLOSE</strong></td>
+            </tr>
+            <tr>
+                <td>8:00~</td>
+                <td colspan="2">10:30</td>
+                <td>10:30~</td>
+                <td colspan="2">15:20</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>
+
